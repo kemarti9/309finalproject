@@ -1,6 +1,7 @@
 # Final Project Design Log
-**Author:** <Kennedy Martin> · **P2 code used:** <instructor reference> · **P3 code used:** <my own>
-**Tools used:** <AI assistant for explaining the spec, debugging, and polishing design log>
+Author: Kennedy Martin
+P2 code used: instructor reference: P3 code used: my own
+Tools used: AI assistant for explaining the spec, debugging, and polishing design log
 ## 1. LRU cache: why get and put are O(1)
 
 Pointer changes for a hit on a middle node called Middle:
